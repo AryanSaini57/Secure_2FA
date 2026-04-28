@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2FA Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Two-Factor Auth</h2>
+        <form action="/verify-2fa" method="POST">
+            <div class="form-group text-center">
+                <label for="token">Enter the 6-digit code from Google Authenticator</label>
+                <input type="text" id="token" name="token" required autocomplete="off" placeholder="123456" style="text-align:center; letter-spacing: 5px; font-size: 1.25rem;">
+            </div>
+            <button type="submit">Verify & Login</button>
+        </form>
+        <div class="links">
+            <p><a href="/login.html">Cancel Login</a></p>
+        </div>
+    </div>
+</body>
+</html>
